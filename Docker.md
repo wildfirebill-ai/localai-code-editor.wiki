@@ -58,9 +58,9 @@ Published to GHCR: `ghcr.io/wildfirebill-ai/localai-code-editor`
 4. Configure ports (4801) and volumes
 5. Apply and start
 
-### Unraid Template
+### Unraid
 
-An Unraid Community Apps template is available in the [unraid-configs repository](https://github.com/wildfirebill-ai/unraid-configs).
+The Docker image works directly on Unraid. No special template needed — just use the Docker run command above.
 
 ## Environment Variables
 

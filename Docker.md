@@ -60,12 +60,12 @@ Published to GHCR: `ghcr.io/wildfirebill-ai/localai-code-editor`
 
 ### Unraid Community Apps Template
 
-A template is included in the repository at `unraid/template.xml`.
+A template is included in the repository at `unraid/localai-code-editor.xml`.
 
 **Install via Community Apps:**
 1. Add the template URL to Community Apps settings:
    ```
-   https://raw.githubusercontent.com/wildfirebill-ai/localai-code-editor/main/unraid/template.xml
+   https://raw.githubusercontent.com/wildfirebill-ai/localai-code-editor/main/unraid/localai-code-editor.xml
    ```
 2. Search for "LocalAI Code Editor" in the Apps tab
 3. Click Install and configure paths

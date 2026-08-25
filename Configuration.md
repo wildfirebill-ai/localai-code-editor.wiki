@@ -38,7 +38,7 @@ Create `.localai/system.md` in your workspace root to customize the agent's beha
 ```markdown
 # System Instructions
 
-You are a helpful coding assistant.
+You are a helpful coding assistant working in {{workspace}} on branch {{git_branch}}.
 
 - Always use TypeScript strict mode
 - Write tests for new logic
@@ -46,11 +46,33 @@ You are a helpful coding assistant.
 - Never touch files under vendor/
 ```
 
-Presets available:
+### Template Variables
+
+Use these variables in your system prompt — they're substituted at runtime:
+
+| Variable | Replaced with |
+|----------|---------------|
+| `{{workspace}}` | Current workspace path |
+| `{{git_branch}}` | Current git branch name |
+| `{{date}}` | Today's date (YYYY-MM-DD) |
+| `{{time}}` | Current time (HH:MM:SS) |
+| `{{weekday}}` | Day of the week (Monday, Tuesday, ...) |
+
+### Presets
+
+Available in Settings → Agent Instructions:
 - **Code Assistant** — general coding help
 - **Security Reviewer** — security-focused code review
 - **DevOps Helper** — infrastructure and deployment
 - **Refactor Expert** — code cleanup and simplification
+
+### Agent Memory
+
+Store persistent notes the agent reads for context:
+- Navigate to Settings → Agent Memory
+- Add notes with a key, content, and category (General, Build, Config, Findings, Decisions)
+- Notes are stored in `.localai/memory/<key>.md`
+- The agent loads these automatically during runs
 
 ## Workspace Settings
 

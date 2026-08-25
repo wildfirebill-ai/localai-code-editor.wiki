@@ -4,6 +4,15 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
+### v0.2.2 (2026-08-25)
+- Custom System Prompt Variables: `{{workspace}}`, `{{git_branch}}`, `{{date}}`, `{{time}}`, `{{weekday}}`
+- Agent Conversation Export: download chat as Markdown or JSON
+- Tool Description Customization: edit MCP tool descriptions per workspace
+- Agent Token Usage Dashboard: visual input/output bar with cost estimate
+- Update Checker: check GitHub releases API for new versions
+- Auto-update Schedule: configurable checkbox for startup update checks
+- Agent Memory: persistent notes in `.localai/memory/` with categories
+
 ### v0.2.1 (2026-08-25)
 - Agent Skills Marketplace with 18 curated skills
 - Docker-in-Docker Sandbox for safe code execution

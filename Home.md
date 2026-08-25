@@ -11,6 +11,7 @@ No cloud. No API keys. No telemetry.
 | Page | Description |
 |------|-------------|
 | [Getting Started](Getting-Started) | Install and run your first session |
+| [Configuration](Configuration) | Prompt variables, agent memory, settings |
 | [Architecture](Architecture) | How the codebase is structured |
 | [Configuration](Configuration) | Providers, MCP servers, settings |
 | [Skills](Skills) | Agent skills system and marketplace |

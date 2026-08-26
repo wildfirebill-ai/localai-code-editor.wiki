@@ -4,6 +4,13 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
+### v0.2.3 (2026-08-25)
+- Git Stash: stash, pop, list, and drop from the Git panel
+- Interactive Commit Editor: modal editor for commit messages
+- Commit History Viewer: log with author, date, and inline diff preview
+- Branch Comparison: diff two branches side-by-side
+- Fix: skip .dart_tool, Pods, .gradle in file explorer
+
 ### v0.2.2 (2026-08-25)
 - Custom System Prompt Variables: `{{workspace}}`, `{{git_branch}}`, `{{date}}`, `{{time}}`, `{{weekday}}`
 - Agent Conversation Export: download chat as Markdown or JSON

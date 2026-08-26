@@ -4,6 +4,13 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
+### v0.2.4 (2026-08-26)
+- Bracket Matching & Auto-close with colorized pair highlighting
+- Multi-cursor Editing: Ctrl+D next occurrence, Alt+Click add cursor
+- Code Folding: indentation-based with hover controls
+- File Encoding Detection: shown in editor tab
+- Breadcrumbs: enabled by default
+
 ### v0.2.3 (2026-08-25)
 - Git Stash: stash, pop, list, and drop from the Git panel
 - Interactive Commit Editor: modal editor for commit messages

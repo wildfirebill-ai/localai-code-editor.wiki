@@ -4,6 +4,12 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
+### v0.2.7 (2026-08-26)
+- Theme Switcher: light, dark, high-contrast, system
+- Release Notes: view in modal instead of browser
+- Skill Versioning: semver in frontmatter
+- Skill Search: skills.search RPC
+
 ### v0.2.6 (2026-08-26) — includes v0.2.4 + v0.2.5
 - Find & Replace with regex, case-sensitive, whole-word
 - Debug Console with real-time logs, filtering, and server info

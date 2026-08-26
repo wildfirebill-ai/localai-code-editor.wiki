@@ -4,22 +4,14 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
-### v0.2.6 (2026-08-26)
+### v0.2.6 (2026-08-26) — includes v0.2.4 + v0.2.5
 - Find & Replace with regex, case-sensitive, whole-word
-- MCP Auto-reconnect with exponential backoff
-- MCP Health Check, Tool Call Retry, Server Logs, Config Export
-
-### v0.2.5 (2026-08-26)
 - Debug Console with real-time logs, filtering, and server info
-- Server-side ring buffer logger capturing console, errors, startup
-- Debug RPCs: debug.logs, debug.info
-
-### v0.2.4 (2026-08-26)
 - Bracket Matching & Auto-close with colorized pair highlighting
 - Multi-cursor Editing: Ctrl+D next occurrence, Alt+Click add cursor
 - Code Folding: indentation-based with hover controls
-- File Encoding Detection: shown in editor tab
-- Breadcrumbs: enabled by default
+- MCP Auto-reconnect, Health Check, Tool Retry, Server Logs, Config Export
+- File Encoding Detection, Breadcrumbs
 
 ### v0.2.3 (2026-08-25)
 - Git Stash: stash, pop, list, and drop from the Git panel

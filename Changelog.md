@@ -4,6 +4,11 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
+### v0.2.5 (2026-08-26)
+- Debug Console with real-time logs, filtering, and server info
+- Server-side ring buffer logger capturing console, errors, startup
+- Debug RPCs: debug.logs, debug.info
+
 ### v0.2.4 (2026-08-26)
 - Bracket Matching & Auto-close with colorized pair highlighting
 - Multi-cursor Editing: Ctrl+D next occurrence, Alt+Click add cursor

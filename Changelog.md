@@ -4,6 +4,11 @@ See [CHANGELOG.md](https://github.com/wildfirebill-ai/localai-code-editor/blob/m
 
 ## Recent Releases
 
+### v0.2.6 (2026-08-26)
+- Find & Replace with regex, case-sensitive, whole-word
+- MCP Auto-reconnect with exponential backoff
+- MCP Health Check, Tool Call Retry, Server Logs, Config Export
+
 ### v0.2.5 (2026-08-26)
 - Debug Console with real-time logs, filtering, and server info
 - Server-side ring buffer logger capturing console, errors, startup
